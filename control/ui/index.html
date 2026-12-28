@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="hub-token" content="">
+<link rel="stylesheet" href="styles.css">
+<title>斐讯 · 总控工作台</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">斐</span><div><h1>总控工作台</h1><p>本机回环 · 只读观测与确认式操作</p></div></div>
+  <div class="top-actions"><span id="clock" class="muted">正在连接</span><button id="refresh-all" class="button primary">刷新状态</button></div>
+</header>
+<div class="layout">
+  <nav class="tabs" aria-label="总控页面">
+    <button class="tab active" data-tab="dashboard">总控工作台</button>
+    <button class="tab" data-tab="magpie">Magpie 算力雷达</button>
+    <button class="tab" data-tab="orca">Orca 派单预演</button>
+    <button class="tab" data-tab="github">GitHub 项目</button>
+  </nav>
+  <main id="main" class="content">
+    <p class="loading">正在加载本机服务状态…</p>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
