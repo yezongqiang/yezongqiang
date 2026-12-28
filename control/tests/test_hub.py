@@ -235,6 +235,24 @@ class HubTests(unittest.TestCase):
         self.assertIn("routing=order", dry["commandPreview"])
         self.assertIn("stays=session", dry["commandPreview"])
 
+    def test_projects_payload_reads_config_and_service_availability(self):
+        old_file = hub.PROJECTS_FILE
+        old_services = hub.services_payload
+        try:
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / "projects.json"
+                path.write_text(json.dumps([{"id": "demo", "name": "演示工作台", "purpose": "测试入口", "status": "active", "entry": "/demo", "serviceId": "demo-service"}], ensure_ascii=False), encoding="utf-8")
+                hub.PROJECTS_FILE = path
+                hub.services_payload = lambda: {"services": [{"id": "demo-service", "online": True}]}
+                body = hub.projects_payload()
+                self.assertTrue(body["ok"])
+                self.assertEqual(body["count"], 1)
+                self.assertEqual(body["items"][0]["entry"], "/demo")
+                self.assertEqual(body["items"][0]["availability"], "online")
+        finally:
+            hub.PROJECTS_FILE = old_file
+            hub.services_payload = old_services
+
     def test_github_projects_payload_is_read_only_and_normalized(self):
         old_run_process = hub.run_process
         calls = []

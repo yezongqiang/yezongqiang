@@ -1,0 +1,6 @@
+[
+  {"id": "control-hub", "name": "总经理总工作台", "purpose": "汇总项目入口与本地服务状态", "status": "active", "availability": "ready", "entry": "/", "kind": "总控"},
+  {"id": "manager-cockpit", "name": "静态总经理驾驶舱", "purpose": "查看静态驾驶舱产品、工单与占位概况", "status": "active", "availability": "ready", "entry": "/cockpit.html", "kind": "页面"},
+  {"id": "video-studio", "name": "AI 视频创意工坊", "purpose": "视频创意与生成工作台", "status": "active", "availability": "unknown", "serviceId": "studio", "entry": "http://127.0.0.1:18620", "kind": "服务"},
+  {"id": "market-workbench", "name": "A 股市场工作台", "purpose": "市场数据获取与复盘动作入口", "status": "active", "availability": "ready", "entry": "/", "kind": "工作台"}
+]

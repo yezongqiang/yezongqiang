@@ -32,6 +32,7 @@ AUDIT_FILE = TMP_ROOT / "audit.jsonl"
 MARKET_OUTPUT = Path(r"J:\Projects\market-workbench\output")
 SHANGYAO_FILE = Path(r"J:\Projects\上药工作台\02-上药工作台.html")
 BUSINESS_FILE = Path(r"J:\Projects\01-经营看板云端接入\11-经营日更分析\03-经营看板.html")
+PROJECTS_FILE = ROOT / "projects.json"
 MAGPIE_BASE = "http://127.0.0.1:3425"
 SENSITIVE_KEYS = {
     "user", "username", "email", "account", "provider_account", "provider_key_name", "provider_key_id",
@@ -398,6 +399,28 @@ def github_projects_payload() -> dict[str, Any]:
     return sanitize({"ok": True, "items": items, "count": len(items), "fetchedAt": dt.datetime.now(dt.timezone.utc).isoformat()})
 
 
+def projects_payload() -> dict[str, Any]:
+    """Load the local workbench directory from a relative, credential-free config."""
+    try:
+        raw = json.loads(PROJECTS_FILE.read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return {"ok": False, "items": [], "error": "项目入口配置不可用"}
+    if not isinstance(raw, list):
+        return {"ok": False, "items": [], "error": "项目入口配置必须是数组"}
+    services = {row.get("id"): row for row in services_payload().get("services", []) if isinstance(row, dict)}
+    items: list[dict[str, Any]] = []
+    for row in raw:
+        if not isinstance(row, dict):
+            continue
+        entry = row.get("entry")
+        if entry is not None and not isinstance(entry, str):
+            continue
+        service_id = row.get("serviceId")
+        service = services.get(service_id) if service_id else None
+        items.append({"id": str(row.get("id") or ""), "name": str(row.get("name") or "未命名项目"), "purpose": str(row.get("purpose") or ""), "status": str(row.get("status") or "unknown"), "availability": "online" if service and service.get("online") else ("offline" if service_id else str(row.get("availability") or "ready")), "entry": entry, "serviceId": service_id, "kind": str(row.get("kind") or "工作台")})
+    return sanitize({"ok": True, "items": items, "count": len(items), "config": PROJECTS_FILE.name})
+
+
 def default_groups() -> list[dict[str, Any]]:
     return [{"groupId": gid, "routing": "smart", "stays": "session", "members": 0, "source": "fallback"} for gid in GROUPS]
 
@@ -721,6 +744,8 @@ class HubHandler(http.server.BaseHTTPRequestHandler):
     def _get_api(self, path: str, query: dict[str, list[str]]) -> None:
         if path == "/api/services":
             self._json(200, services_payload())
+        elif path == "/api/projects":
+            self._json(200, projects_payload())
         elif path == "/api/static-cockpit":
             self._json(200, cockpit_payload())
         elif path == "/api/quotas":

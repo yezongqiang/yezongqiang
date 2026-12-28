@@ -48,3 +48,8 @@ py -3 -I -m py_compile 'control\hub_server.py'
 py -3 -I -B 'control\tests\test_hub.py'
 node --check 'control\ui\app.js'
 ```
+
+
+## 项目总览
+
+首页项目总览读取 `control/projects.json`，配置项目名称、用途、状态、入口和可选服务探活标识。入口使用相对 URL 或本机服务 URL，不写入本机绝对路径、凭据、令牌或 Cookie。修改配置后可用 `/api/projects` 检查接口结果。
