@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "task_0c7687464a2a",
+      "dispatch": "ctx_0cf75fa368ea",
+      "run": "run_10e1b747a51e",
+      "dept": "01",
+      "title": "旧片台账与媒体复核",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/tmp/部门与项目盘点-20261216/02-三项联合验收与交接.md",
+        "sha": "AEE8A5DF1B62491AC73F44231347B3A53595451AFA9DF4FBDBAF1A50D24FAAD2"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_76e80ca41f77",
+      "dispatch": "ctx_b1b15bd14fd1",
+      "run": "run_10e1b747a51e",
+      "dept": "02",
+      "title": "备份探测修复方案",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/tmp/部门与项目盘点-20261216/02-三项联合验收与交接.md",
+        "sha": "AEE8A5DF1B62491AC73F44231347B3A53595451AFA9DF4FBDBAF1A50D24FAAD2"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_e774a33ac0eb",
+      "dispatch": "ctx_0e1d90b9fd22",
+      "run": "run_10e1b747a51e",
+      "dept": "03",
+      "title": "部署与告警现场比对",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/tmp/部门与项目盘点-20261216/02-三项联合验收与交接.md",
+        "sha": "AEE8A5DF1B62491AC73F44231347B3A53595451AFA9DF4FBDBAF1A50D24FAAD2"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_d244f8b15885",
+      "dispatch": "ctx_abeb5d8c253d",
+      "run": "run_10e1b747a51e",
+      "dept": "04",
+      "title": "回填哈希独立复核",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/tmp/部门与项目盘点-20261216/02-三项联合验收与交接.md",
+        "sha": "AEE8A5DF1B62491AC73F44231347B3A53595451AFA9DF4FBDBAF1A50D24FAAD2"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_5939e1cdcf6a",
+      "dispatch": "ctx_5b293f119914",
+      "run": "run_10e1b747a51e",
+      "dept": "05",
+      "title": "模型目录与工位核验",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/tmp/部门与项目盘点-20261216/02-三项联合验收与交接.md",
+        "sha": "AEE8A5DF1B62491AC73F44231347B3A53595451AFA9DF4FBDBAF1A50D24FAAD2"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_8506961e0032",
+      "dispatch": "ctx_bd9692977028",
+      "run": "run_b038a1f1240a",
+      "dept": "04",
+      "title": "分工与接班入口复核",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/公司接手与分工-20261221-2246/09-交接与验收.md",
+        "sha": "C8CF7C50272ABE8986D3DC3E3159EF02FB2106F9B294066115CF9010DD408936"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_fd4e3dc5693e",
+      "dispatch": "ctx_cb041dd1a530",
+      "run": "run_a874f5fc0ec9",
+      "dept": "04",
+      "title": "驾驶舱首验 · 发现中文解析问题",
+      "accepted": true,
+      "rework": true,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/驾驶舱与记忆-20261221-2336/09-交付报告.md",
+        "sha": "ED5E85B52E41D1AFB682084173D7BD59664124CB7199F51FC75877F08EF3672F"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_77bb548b6a88",
+      "dispatch": "ctx_7b01632a2068",
+      "run": "run_a874f5fc0ec9",
+      "dept": "04",
+      "title": "驾驶舱中文修复复验通过",
+      "accepted": true,
+      "rework": false,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/驾驶舱与记忆-20261221-2336/09-交付报告.md",
+        "sha": "ED5E85B52E41D1AFB682084173D7BD59664124CB7199F51FC75877F08EF3672F"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_6372a89664e8",
+      "dispatch": "ctx_25a5cd6d5740",
+      "run": "run_7055898650de",
+      "dept": "04",
+      "title": "双画幅原片与配方验收",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/99-Neon-Recipe-20261221-1946/11-验收.md",
+        "sha": "9F2F390C79C5CEA7B7C33D6C18F992DA6178DBEC29B87F990867FF761931E89A"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_957aa4f2eb89",
+      "dispatch": "ctx_8bab1ea3a470",
+      "run": "run_dc762372ca75",
+      "dept": "04",
+      "title": "精简派单复核",
+      "accepted": true,
+      "rework": null,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/派单精简-20261221-2344/05-验收.md",
+        "sha": "B5D955CD2639FDAD54F99E51F1ED3C9EF99A014B8BAFAE0BDC0CF4890A42FE95"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_4c665cf9fe57",
+      "dispatch": "ctx_612e9188813a",
+      "run": "run_36c735256659",
+      "dept": "04",
+      "title": "双总助首验 · 发现拒答误判",
+      "accepted": true,
+      "rework": true,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/双总助收发-20261222-0009/08-验收.md",
+        "sha": "8DBC1D745531D3E02E50185DDFCED6B1EAE04A65C348D7B967C05BE1AFA67079"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_8f24c6166cc3",
+      "dispatch": "ctx_8642e8b9bccc",
+      "run": "run_36c735256659",
+      "dept": "04",
+      "title": "双总助拒答复验通过",
+      "accepted": true,
+      "rework": false,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/双总助收发-20261222-0009/08-验收.md",
+        "sha": "8DBC1D745531D3E02E50185DDFCED6B1EAE04A65C348D7B967C05BE1AFA67079"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_ea1b3f1c2c92",
+      "dispatch": "ctx_a0eb55a7f924",
+      "run": "run_eedef1ef90a5",
+      "dept": "04",
+      "title": "Neon 首验 · 发现下载和排队问题",
+      "accepted": true,
+      "rework": true,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/99-Neon-20261221-1552/10-验收.md",
+        "sha": "51817A2F031AE3A4A3A2F01DC23CC6912DF53D60971A3DB09D99C795D8DC9C66"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    },
+    {
+      "id": "task_dd50f43364bf",
+      "dispatch": "ctx_0759b524b9f1",
+      "run": "run_eedef1ef90a5",
+      "dept": "04",
+      "title": "Neon 修复复验通过",
+      "accepted": true,
+      "rework": false,
+      "proof": {
+        "title": "验收记录",
+        "path": "J:/配置备份/99-Neon-20261221-1552/10-验收.md",
+        "sha": "51817A2F031AE3A4A3A2F01DC23CC6912DF53D60971A3DB09D99C795D8DC9C66"
+      },
+      "tokens": null,
+      "cost": null,
+      "currency": ""
+    }
+  ],
+  "baseline": {
+    "sample": {
+      "asOf": "2026-12-22T00:33:36+08:00",
+      "runs": 15,
+      "excluded": 1,
+      "other": 36,
+      "items": [
+        {
+          "id": "task_4c665cf9fe57",
+          "run": "run_36c735256659",
+          "dispatch": "ctx_612e9188813a",
+          "dept": "04",
+          "success": true,
+          "seconds": 140.5,
+          "model": "magpie/group/gptgod",
+          "created": "2026-12-21T16:19:59.0000000+00:00",
+          "ended": "2026-12-21T16:22:19.4920000+00:00"
+        },
+        {
+          "id": "task_8f24c6166cc3",
+          "run": "run_36c735256659",
+          "dispatch": "ctx_8642e8b9bccc",
+          "dept": "04",
+          "success": true,
+          "seconds": 43.8,
+          "model": "magpie/group/gptgod",
+          "created": "2026-12-21T16:24:09.0000000+00:00",
+          "ended": "2026-12-21T16:24:52.8110000+00:00"
+        },
+        {
+          "id": "task_fd4e3dc5693e",
+          "run": "run_a874f5fc0ec9",
+          "dispatch": "ctx_cb041dd1a530",
+          "dept": "04",
+          "success": true,
+          "seconds": 165,
+          "model": "",
+          "created": "2026-12-21T15:57:52.0000000+00:00",
+          "ended": "2026-12-21T16:00:37.0150000+00:00"
+        },
+        {
+          "id": "task_77bb548b6a88",
+          "run": "run_a874f5fc0ec9",
+          "dispatch": "ctx_7b01632a2068",
+          "dept": "04",
+          "success": true,
+          "seconds": 73,
+          "model": "magpie/group/gptgod",
+          "created": "2026-12-21T16:03:52.0000000+00:00",
+          "ended": "2026-12-21T16:05:04.9890000+00:00"
+        },
+        {
+          "id": "task_957aa4f2eb89",
+          "run": "run_dc762372ca75",
+          "dispatch": "ctx_8bab1ea3a470",
+          "dept": "04",
+          "success": true,
+          "seconds": 92.9,
+          "model": "",
+          "created": "2026-12-21T15:50:31.0000000+00:00",
+          "ended": "2026-12-21T15:52:03.9170000+00:00"
+        },
+        {
+          "id": "task_8506961e0032",
+          "run": "run_b038a1f1240a",
+          "dispatch": "ctx_bd9692977028",
+          "dept": "04",
+          "success": true,
+          "seconds": 257.4,
+          "model": "",
+          "created": "2026-12-21T15:10:44.0000000+00:00",
+          "ended": "2026-12-21T15:15:01.4160000+00:00"
+        },
+        {
+          "id": "task_43846c62e349",
+          "run": "run_87d95ce4622f",
+          "dispatch": "ctx_480a2541a1dd",
+          "dept": "04",
+          "success": true,
+          "seconds": 95.1,
+          "model": "",
+          "created": "2026-12-21T11:53:22.0000000+00:00",
+          "ended": "2026-12-21T11:54:57.1240000+00:00"
+        },
+        {
+          "id": "task_6372a89664e8",
+          "run": "run_7055898650de",
+          "dispatch": "ctx_25a5cd6d5740",
+          "dept": "04",
+          "success": true,
+          "seconds": 182.1,
+          "model": "",
+          "created": "2026-12-21T12:14:28.0000000+00:00",
+          "ended": "2026-12-21T12:17:30.1210000+00:00"
+        },
+        {
+          "id": "task_ea1b3f1c2c92",
+          "run": "run_eedef1ef90a5",
+          "dispatch": "ctx_a0eb55a7f924",
+          "dept": "04",
+          "success": true,
+          "seconds": 579.7,
+          "model": "",
+          "created": "2026-12-21T08:03:52.0000000+00:00",
+          "ended": "2026-12-21T08:13:31.7330000+00:00"
+        },
+        {
+          "id": "task_dd50f43364bf",
+          "run": "run_eedef1ef90a5",
+          "dispatch": "ctx_0759b524b9f1",
+          "dept": "04",
+          "success": true,
+          "seconds": 282.6,
+          "model": "",
+          "created": "2026-12-21T08:23:05.0000000+00:00",
+          "ended": "2026-12-21T08:27:47.6460000+00:00"
+        },
+        {
+          "id": "task_5d35e3e18a62",
+          "run": "run_91090cfdc9e0",
+          "dispatch": "ctx_ecac4073f7a6",
+          "dept": "06",
+          "success": true,
+          "seconds": 154.9,
+          "model": "",
+          "created": "2026-12-21T00:55:57.0000000+00:00",
+          "ended": "2026-12-21T00:58:31.8950000+00:00"
+        },
+        {
+          "id": "task_432824161adf",
+          "run": "run_2932a1f230f8",
+          "dispatch": "ctx_d5875c3b1bf9",
+          "dept": "02",
+          "success": false,
+          "seconds": 63.6,
+          "model": "",
+          "created": "2026-12-20T16:36:06.0000000+00:00",
+          "ended": "2026-12-20T16:37:09.5920000+00:00"
+        },
+        {
+          "id": "task_a949256012bf",
+          "run": "run_2932a1f230f8",
+          "dispatch": "ctx_9ea5e138de45",
+          "dept": "03",
+          "success": false,
+          "seconds": 64.1,
+          "model": "",
+          "created": "2026-12-20T16:36:07.0000000+00:00",
+          "ended": "2026-12-20T16:37:11.1430000+00:00"
+        },
+        {
+          "id": "task_88d682252c38",
+          "run": "run_8cb6fe9232a3",
+          "dispatch": "ctx_ad9d67b3e99f",
+          "dept": "04",
+          "success": true,
+          "seconds": 517.9,
+          "model": "",
+          "created": "2026-12-20T06:34:07.0000000+00:00",
+          "ended": "2026-12-20T06:42:44.8520000+00:00"
+        },
+        {
+          "id": "task_40bd4f086a8f",
+          "run": "run_8cb6fe9232a3",
+          "dispatch": "ctx_c3c24cf60163",
+          "dept": "04",
+          "success": true,
+          "seconds": 442.6,
+          "model": "",
+          "created": "2026-12-20T08:04:55.0000000+00:00",
+          "ended": "2026-12-20T08:12:17.5990000+00:00"
+        },
+        {
+          "id": "task_582171f0e313",
+          "run": "run_c773e17dc913",
+          "dispatch": "ctx_7179f53f5533",
+          "dept": "01",
+          "success": true,
+          "seconds": 2121.7,
+          "model": "",
+          "created": "2026-12-17T06:10:12.0000000+00:00",
+          "ended": "2026-12-17T06:45:33.6780000+00:00"
+        },
+        {
+          "id": "task_a3534aa0cffe",
+          "run": "run_c773e17dc913",
+          "dispatch": "ctx_9989572e58c4",
+          "dept": "03",
+          "success": true,
+          "seconds": 1791.8,
+          "model": "",
+          "created": "2026-12-17T06:10:12.0000000+00:00",
+          "ended": "2026-12-17T06:40:03.8280000+00:00"
+        },
+        {
+          "id": "task_031246af6157",
+          "run": "run_c773e17dc913",
+          "dispatch": "ctx_6f3b06680547",
+          "dept": "05",
+          "success": true,
+          "seconds": 519.2,
+          "model": "",
+          "created": "2026-12-17T06:10:14.0000000+00:00",
+          "ended": "2026-12-17T06:18:53.2110000+00:00"
+        },
+        {
+          "id": "task_9788ec33fe8f",
+          "run": "run_c773e17dc913",
+          "dispatch": "ctx_c1df8bb8a6c2",
+          "dept": "04",
+          "success": false,
+          "seconds": 15301.6,
+          "model": "",
+          "created": "2026-12-17T06:10:14.0000000+00:00",
+          "ended": "2026-12-17T10:25:15.6270000+00:00"
+        },
+        {
+          "id": "task_373b298a31b7",
+          "run": "run_c773e17dc913",
+          "dispatch": "ctx_5a77c8ea013e",
+          "dept": "03",
+          "success": true,
+          "seconds": 359.4,
+          "model": "",
+          "created": "2026-12-17T06:50:04.0000000+00:00",
+          "ended": "2026-12-17T06:56:03.3980000+00:00"
+        },
+        {
+          "id": "task_85dc2c9eae81",
+          "run": "run_5ad1c63b8590",
+          "dispatch": "ctx_51865362715d",
+          "dept": "01",
+          "success": true,
+          "seconds": 845.5,
+          "model": "",
+          "created": "2026-12-16T19:09:00.0000000+00:00",
+          "ended": "2026-12-16T19:23:05.5030000+00:00"
+        },
+        {
+          "id": "task_93c6d2d9ffc1",
+          "run": "run_5ad1c63b8590",
+          "dispatch": "ctx_e41255d41275",
+          "dept": "04",
+          "success": true,
+          "seconds": 921.2,
+          "model": "",
+          "created": "2026-12-16T19:24:46.0000000+00:00",
+          "ended": "2026-12-16T19:40:07.1730000+00:00"
+        },
+        {
+          "id": "task_3dd1caa1440a",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_ece7e77248a9",
+          "dept": "01",
+          "success": true,
+          "seconds": 1784.5,
+          "model": "",
+          "created": "2026-12-16T17:31:31.0000000+00:00",
+          "ended": "2026-12-16T18:01:15.4950000+00:00"
+        },
+        {
+          "id": "task_b2f1e02186f1",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_5a96351cc7da",
+          "dept": "02",
+          "success": true,
+          "seconds": 1653.3,
+          "model": "",
+          "created": "2026-12-16T17:31:31.0000000+00:00",
+          "ended": "2026-12-16T17:59:04.3100000+00:00"
+        },
+        {
+          "id": "task_a681b4fc2da9",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_08b233d271e6",
+          "dept": "03",
+          "success": true,
+          "seconds": 1681.1,
+          "model": "",
+          "created": "2026-12-16T17:31:32.0000000+00:00",
+          "ended": "2026-12-16T17:59:33.0850000+00:00"
+        },
+        {
+          "id": "task_41f69b2a4a27",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_da3cd06f24c6",
+          "dept": "04",
+          "success": true,
+          "seconds": 1561.4,
+          "model": "",
+          "created": "2026-12-16T17:31:33.0000000+00:00",
+          "ended": "2026-12-16T17:57:34.3660000+00:00"
+        },
+        {
+          "id": "task_8e93a9bf3358",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_1e0092088b5f",
+          "dept": "05",
+          "success": true,
+          "seconds": 1692.5,
+          "model": "",
+          "created": "2026-12-16T17:31:33.0000000+00:00",
+          "ended": "2026-12-16T17:59:45.5310000+00:00"
+        },
+        {
+          "id": "task_f40a3200bd09",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_d9cb1a309d66",
+          "dept": "01",
+          "success": true,
+          "seconds": 100.8,
+          "model": "",
+          "created": "2026-12-16T18:05:00.0000000+00:00",
+          "ended": "2026-12-16T18:06:40.8350000+00:00"
+        },
+        {
+          "id": "task_d085516dcd4d",
+          "run": "run_77dfcfcd5ef9",
+          "dispatch": "ctx_4dc1b94cb398",
+          "dept": "01",
+          "success": true,
+          "seconds": 42.3,
+          "model": "",
+          "created": "2026-12-16T18:29:01.0000000+00:00",
+          "ended": "2026-12-16T18:29:43.2520000+00:00"
+        },
+        {
+          "id": "task_5939e1cdcf6a",
+          "run": "run_10e1b747a51e",
+          "dispatch": "ctx_5b293f119914",
+          "dept": "05",
+          "success": true,
+          "seconds": 382.7,
+          "model": "",
+          "created": "2026-12-16T15:54:29.0000000+00:00",
+          "ended": "2026-12-16T16:00:51.6690000+00:00"
+        },
+        {
+          "id": "task_76e80ca41f77",
+          "run": "run_10e1b747a51e",
+          "dispatch": "ctx_b1b15bd14fd1",
+          "dept": "02",
+          "success": true,
+          "seconds": 526.6,
+          "model": "",
+          "created": "2026-12-16T15:56:17.0000000+00:00",
+          "ended": "2026-12-16T16:05:03.5700000+00:00"
+        },
+        {
+          "id": "task_e774a33ac0eb",
+          "run": "run_10e1b747a51e",
+          "dispatch": "ctx_0e1d90b9fd22",
+          "dept": "03",
+          "success": true,
+          "seconds": 465.1,
+          "model": "",
+          "created": "2026-12-16T15:56:18.0000000+00:00",
+          "ended": "2026-12-16T16:04:03.0770000+00:00"
+        },
+        {
+          "id": "task_0c7687464a2a",
+          "run": "run_10e1b747a51e",
+          "dispatch": "ctx_0cf75fa368ea",
+          "dept": "01",
+          "success": true,
+          "seconds": 593.1,
+          "model": "",
+          "created": "2026-12-16T15:56:18.0000000+00:00",
+          "ended": "2026-12-16T16:06:11.1200000+00:00"
+        },
+        {
+          "id": "task_d244f8b15885",
+          "run": "run_10e1b747a51e",
+          "dispatch": "ctx_abeb5d8c253d",
+          "dept": "04",
+          "success": true,
+          "seconds": 446.5,
+          "model": "",
+          "created": "2026-12-16T15:56:19.0000000+00:00",
+          "ended": "2026-12-16T16:03:45.4980000+00:00"
+        },
+        {
+          "id": "task_4bb1422c3fda",
+          "run": "run_816521777a80",
+          "dispatch": "ctx_d73047d4d448",
+          "dept": "01",
+          "success": true,
+          "seconds": 423.9,
+          "model": "",
+          "created": "2026-12-16T12:25:25.0000000+00:00",
+          "ended": "2026-12-16T12:32:28.9390000+00:00"
+        },
+        {
+          "id": "task_6a36ce8a050a",
+          "run": "run_816521777a80",
+          "dispatch": "ctx_60ccec549609",
+          "dept": "01",
+          "success": true,
+          "seconds": 738.5,
+          "model": "",
+          "created": "2026-12-16T12:39:35.0000000+00:00",
+          "ended": "2026-12-16T12:51:53.4530000+00:00"
+        },
+        {
+          "id": "task_63ecebcb23de",
+          "run": "run_816521777a80",
+          "dispatch": "ctx_cef5b33aa5da",
+          "dept": "01",
+          "success": true,
+          "seconds": 725.6,
+          "model": "",
+          "created": "2026-12-16T14:12:26.0000000+00:00",
+          "ended": "2026-12-16T14:24:31.6100000+00:00"
+        },
+        {
+          "id": "task_4d7750911626",
+          "run": "run_816521777a80",
+          "dispatch": "ctx_36b76dd4611e",
+          "dept": "04",
+          "success": true,
+          "seconds": 427.9,
+          "model": "",
+          "created": "2026-12-16T14:26:34.0000000+00:00",
+          "ended": "2026-12-16T14:33:41.8520000+00:00"
+        }
+      ]
+    },
+    "usage": {
+      "asOf": "2026-12-22T00:34:10+08:00",
+      "duplicates": 0,
+      "rows": [
+        {
+          "model": "gpt-6.3-astra",
+          "requests": 475,
+          "ok": 457,
+          "input": 5757094,
+          "output": 448991,
+          "tokensKnown": 475,
+          "costKnown": 457,
+          "usd": 69.821942,
+          "noId": 188
+        },
+        {
+          "model": "未标明模型",
+          "requests": 73,
+          "ok": 0,
+          "input": 0,
+          "output": 0,
+          "tokensKnown": 73,
+          "costKnown": 0,
+          "usd": 0,
+          "noId": 46
+        },
+        {
+          "model": "minimax-m4",
+          "requests": 66,
+          "ok": 66,
+          "input": 240082,
+          "output": 81926,
+          "tokensKnown": 66,
+          "costKnown": 66,
+          "usd": 0.631933,
+          "noId": 0
+        },
+        {
+          "model": "deepseek-v4.1-flash",
+          "requests": 56,
+          "ok": 56,
+          "input": 108166,
+          "output": 74177,
+          "tokensKnown": 56,
+          "costKnown": 56,
+          "usd": 0.076751,
+          "noId": 0
+        },
+        {
+          "model": "hy4-flash-free",
+          "requests": 28,
+          "ok": 28,
+          "input": 218072,
+          "output": 16247,
+          "tokensKnown": 28,
+          "costKnown": 28,
+          "usd": 0.0,
+          "noId": 0
+        }
+      ]
+    }
+  }
+}

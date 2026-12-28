@@ -36,3 +36,15 @@ node --check 'J:\斐讯\总经理驾驶舱\control\ui\app.js'
 ```
 
 测试使用随机端口并在结束时关闭 HTTP 服务。真实的 Magpie 切换、签名、NAS 写入和 GitHub 写操作不在自动测试范围内。
+
+## 仓库纳管范围
+
+仓库纳管总经理驾驶舱的启动入口、页面原型、运行脚本、必要配置、说明文档，以及 `control` 服务、页面资源和测试。`13-归档` 与 `17-日报` 是运行生成的归档和日报数据，`control/__pycache__` 是 Python 缓存，日志、临时文件、媒体文件、压缩包、环境文件和编辑器状态均不纳管，规则见仓库根目录 `.gitignore`。
+
+运行测试和静态检查
+
+```powershell
+py -3 -I -m py_compile 'control\hub_server.py'
+py -3 -I -B 'control\tests\test_hub.py'
+node --check 'control\ui\app.js'
+```

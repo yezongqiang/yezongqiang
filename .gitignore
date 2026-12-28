@@ -1,0 +1,34 @@
+﻿# Python/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs, temporary and local runtime state
+*.log
+*.tmp
+*.temp
+*.pid
+.env
+.env.*
+!.env.example
+
+# Generated cockpit records
+13-归档/
+17-日报/
+
+# Media and large generated outputs
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.zip
+*.7z
+*.iso
+
+# Local editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

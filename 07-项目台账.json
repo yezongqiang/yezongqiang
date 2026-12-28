@@ -1,0 +1,224 @@
+[
+  {
+    "name": "视频制作",
+    "owner": "00 前端架构",
+    "next": "禅意版片尾 29.792–30.000 秒检出黑场，违反指南 A-3，暂缓片尾放行。MetaSo 线路已按董事长指示于 2026-12-22 永久移除，对比矩阵改为 Muse/Flow/豆包即梦三路线，Flow、即梦原片均未入库（0/6），00 前端架构先取得两路线原片或平台报价，复核见 J:/斐讯/tmp/ops-0805/video/01-视频复核.md。",
+    "tasks": [
+      "99 双画幅与本地配方",
+      "雨入空山跨平台对比",
+      "既有片片尾与响度",
+      "雨入空山既有片回填"
+    ],
+    "milestones": [
+      {
+        "title": "双画幅交片",
+        "status": "已验收",
+        "criterion": "竖横版可播放，成片与验收哈希一致，离线包可复查。",
+        "files": [
+          {
+            "title": "双画幅看片",
+            "path": "J:/Projects/video-pipeline/output/neon-cat-pair-20261221/01-看片.html",
+            "sha": "94F034F400FD0096B9CE84DBCEF2E8522A2793D9F04D21E7A1D2570271FFE4C3"
+          },
+          {
+            "title": "竖屏成片",
+            "path": "J:/Projects/video-pipeline/output/neon-cat-pair-20261221/02-portrait.mp4",
+            "sha": "368A22AD334807FC5196EE9BF1E6B9E591A535C39A5F92A7B96162BC005208D2"
+          },
+          {
+            "title": "横屏成片",
+            "path": "J:/Projects/video-pipeline/output/neon-cat-pair-20261221/03-landscape.mp4",
+            "sha": "6218799C0B19195FF9B44EFB97988AE241A440A9D4139E913CA9E924CFB355CD"
+          },
+          {
+            "title": "离线包",
+            "path": "J:/Projects/video-pipeline/output/neon-cat-pair-20261221/08-neon-cat.zip",
+            "sha": "6BFA6293BA25D191213C5E0F4E667D6F255A198BBC86493C273D78AC8C950B4F"
+          },
+          {
+            "title": "验收记录",
+            "path": "J:/配置备份/99-Neon-Recipe-20261221-1946/11-验收.md",
+            "sha": "9F2F390C79C5CEA7B7C33D6C18F992DA6178DBEC29B87F990867FF761931E89A"
+          }
+        ]
+      },
+      {
+        "title": "雨入空山 · Muse 基准片",
+        "status": "已验收",
+        "criterion": "三段各 10 秒，合成版 30.04 秒已解码。仅验证基准素材。",
+        "files": [
+          {
+            "title": "禅意版",
+            "path": "J:/Projects/video-pipeline/output/yurukongshan/packaged/yurukongshan-v1-禅意.mp4",
+            "sha": "229BB27A9CA6241D2E55E55B72DB79D8FF66FAFEA9F865B98332CF4390997943"
+          },
+          {
+            "title": "素材交接",
+            "path": "J:/配置备份/公司接手与分工-20261221-2246/08-业务核验.md",
+            "sha": "2CF17023BA7940035ACC4811C006FDE11A334339A57FD49344639EBDCC62DD2A"
+          }
+        ]
+      },
+      {
+        "title": "跨平台同分镜对比",
+        "status": "待决定",
+        "criterion": "核对 Flow 与即梦原片、用量及 11 项对比矩阵（Muse/Flow/豆包即梦三路线，MetaSo 已永久移除）。现有 Muse 片不替代其他平台。",
+        "files": [
+          {
+            "title": "对比方案",
+            "path": "J:/Projects/video-pipeline/docs/yurukongshan-prompt-packs.md",
+            "sha": "B3CA91D93193A848A7F5AF2D4CFFA93E4DECD7AC3A4C9B0ADDFA3CC132D249D7"
+          },
+          {
+            "title": "离线复核",
+            "path": "J:/斐讯/tmp/ops-0805/video/01-视频复核.md",
+            "sha": "C03EBBE1AE28802C25E60B1492E53086D6DE1ACC776E28CA9AA25D647FC7CE9F"
+          }
+        ]
+      },
+      {
+        "title": "旧片片尾和响度",
+        "status": "待决定",
+        "criterion": "确认片尾处理及响度目标，保留复核结果。记录回填已结束。",
+        "files": []
+      }
+    ]
+  },
+  {
+    "name": "量化投资 · A 股市场工作台",
+    "owner": "A 股市场工作台",
+    "next": "2026-12-24 盘后实时接入与三类免费备用源已由 04-欧姆 13/13 独验 PASS（0fa29e0）并同步群晖 NAS；已注册周一至周五 11:35（midday）与 15:10（review）两项本机定时计划并经 04-欧姆 11/11 独验 PASS（da510f8）。待今日 11:35 与 15:10 首次自然触发核验，仅落 J 盘、不自动同步 NAS、不启用交易。",
+    "tasks": [
+      "A股市场工作台实时接入与盘中复测（2026-12-25）"
+    ],
+    "milestones": [
+      {
+        "title": "盘后样本回放",
+        "status": "已验收",
+        "criterion": "2026-11-12 盘后页与原始样本 31 项比对通过。",
+        "files": [
+          {
+            "title": "11 月 12 日盘后",
+            "path": "J:/Projects/market-workbench/output/market_workbench_20261112_review.html",
+            "sha": "C4769802E247AEF3FD6E94F07A40C15663BA468E74B9C338497487315BFD75B0"
+          }
+        ]
+      },
+      {
+        "title": "午间样本回放",
+        "status": "已验收",
+        "criterion": "2026-11-13 与 11-17 两份午间报告各 31 项比对通过。",
+        "files": [
+          {
+            "title": "11 月 13 日午间",
+            "path": "J:/Projects/market-workbench/output/market_workbench_20261113_midday.html",
+            "sha": "B75BD186C239502ED1138A949B2206A994FD8787873FFE9DF3FE1BAB40048886"
+          },
+          {
+            "title": "11 月 17 日午间",
+            "path": "J:/Projects/market-workbench/output/market_workbench_20261117_midday.html",
+            "sha": "C07D8FBBBDD7235DD27AE5208CDA43C9FE3DE1C6FBAEFC4BAFCD541DC66D9585"
+          }
+        ]
+      },
+      {
+        "title": "新交易日数据",
+        "status": "已验收",
+        "criterion": "2026-12-24 盘后实时直连与三类免费备用源补齐（全A 5573 只、同花顺 90 行业与亿元资金流、情绪 55/100、degraded=[]），经 04-欧姆 13/13 独立验收 PASS 且内存重渲染逐字节吻合，已同步群晖 NAS。",
+        "files": [
+          {
+            "title": "12 月 24 日盘后实时版",
+            "path": "J:/Projects/market-workbench/output/market_workbench_20261224_review.html",
+            "sha": "24210E5762795D121EA2B95D473D48CC4973FE49A15EF99D46386507B24376AB"
+          },
+          {
+            "title": "04 独立验收报告",
+            "path": "J:/配置备份/A股备用源补强-20261225/02-验收与交付/02-独立验收报告.md",
+            "sha": "970D0D8253FA3B076BFB97800F5336D4E67ED990F72DD67CEB86EC91CA17C529"
+          },
+          {
+            "title": "工程说明（实时版）",
+            "path": "J:/Projects/market-workbench/README.md",
+            "sha": "A5D5151CD76DAF70F9B5E21CA47D2C3EB84A96412DB33A36D7A640BE19B419D1"
+          }
+        ]
+      },
+      {
+        "title": "日常运行与送达",
+        "status": "待核",
+        "criterion": "已注册周一至周五 11:35（midday）与 15:10（review）两项本机定时计划（含节假日无报价跳过日志），经 04-欧姆 11/11 独验 PASS；尚未经历首次自然触发，待今日 11:35 与 15:10 实测后复核状态与日志，未启用自动同步 NAS 或交易。",
+        "files": [
+          {
+            "title": "定时计划 04 独立验收",
+            "path": "J:/配置备份/A股定时复盘计划-20261225/02-验收与交付/02-独立验收报告.md",
+            "sha": "E3984589952E42505D4D82329E8E935D3B98C1E7B85B7855C6721C117DA994DB"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "NAS 运维 · 群晖 DS220+",
+    "owner": "群晖运维主窗",
+    "next": "2026-12-25 董事长拍板采纳最小权限退路方案结案：不改 NAS 挂载/ACL、不开容器终端、已取消第三份异机备份。DSM 已核实 Local Storage 1 12-25 03:01:10 成功（1.29 GB，HyperBackup_volume1.hbk 456 文件/22 目录），12-24 03:00 重采 2/2 文件级样本 SHA-256 验收通过；orca-worker 监控告警（unknown/unreadable）保留为已知限制，日常备份成败以 DSM 记录为准。n8n 群晖部署继续暂缓。",
+    "tasks": [
+      "群晖备份恢复点",
+      "n8n 群晖部署"
+    ],
+    "milestones": [
+      {
+        "title": "告警排查与核验清单",
+        "status": "已验收",
+        "criterion": "已有部署比对、异常分类与待取证清单。该交付只覆盖诊断。",
+        "files": [
+          {
+            "title": "现场接手单",
+            "path": "J:/配置备份/公司接手与分工-20261221-2246/08-业务核验.md",
+            "sha": "2CF17023BA7940035ACC4811C006FDE11A334339A57FD49344639EBDCC62DD2A"
+          }
+        ]
+      },
+      {
+        "title": "备份目标与挂载",
+        "status": "已验收",
+        "criterion": "已在可信 DSM 核实 Local Storage 1 目标位于卷 2 目标共享下 HyperBackup_volume1.hbk（456 文件/22 目录），orca-worker 挂载 /volume2:/backup:ro、BACKUP_DIR=/backup；董事长拍板采纳退路方案，不改挂载与 ACL，保留监控未知告警为已知限制。",
+        "files": [
+          {
+            "title": "库实址与权限核对",
+            "path": "J:/配置备份/群晖备份结案登记-20261225/02-归档依据/34-备份库实址与权限核对.md",
+            "sha": "5BA87EA14613B17CF055F42971EACCA419A2A228BD562DD0205C07495E98284E"
+          },
+          {
+            "title": "同身份只读诊断包验收",
+            "path": "J:/配置备份/群晖备份结案登记-20261225/02-归档依据/36-同身份只读诊断包验收.md",
+            "sha": "EA4A7374035583F7A257C7C11920DE6744128A11AC86F3202429060A7BBF0A60"
+          }
+        ]
+      },
+      {
+        "title": "可浏览恢复点",
+        "status": "已验收",
+        "criterion": "DSM 核实 Local Storage 1 共 15 个版本且 12-25 03:00:04–03:01:10 最新版本成功（1.29 GB，覆盖 docker 与 orca_deliverables）；12-24 03:00 版本在备份资源管理器可浏览。",
+        "files": [
+          {
+            "title": "任务与监控现场核对",
+            "path": "J:/配置备份/群晖备份结案登记-20261225/02-归档依据/30-群晖任务与监控现场核对.md",
+            "sha": "7436848FDB43DC02B64C5E204E9ED9DCA93A12336C759C9B29462E1E9FEA8CD3"
+          }
+        ]
+      },
+      {
+        "title": "隔离恢复抽样",
+        "status": "已验收",
+        "criterion": "12-24 03:00 备份版本重采 2/2 隔离样本（crontab 1,246 B 与 market_workbench_20261112_review.html 132,976 B）SHA-256 与本机原件逐字节校验通过，未触及生产恢复；整库/整机异机演练已按指示取消。",
+        "files": [
+          {
+            "title": "重采文件级恢复验收",
+            "path": "J:/配置备份/群晖备份结案登记-20261225/02-归档依据/20-重采文件级恢复验收.md",
+            "sha": "23D69EB9CB9E89138F0415D0C6277033104EAD76077E946EB891DD866B08C861"
+          }
+        ]
+      }
+    ]
+  }
+]

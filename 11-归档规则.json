@@ -1,0 +1,1019 @@
+{
+    "schema":  1,
+    "reviewedAt":  "2026-12-22",
+    "orders":  [
+                   {
+                       "id":  "task_0c9ae98b8b07",
+                       "run":  "run_bbfebf6862af",
+                       "dispatch":  "ctx_e500056a2951",
+                       "dept":  "04",
+                       "title":  "绩效与三项目验收",
+                       "note":  "验收报告逐项列明原单、复核数与完成状态。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/配置备份/绩效与项目-20261222-0024/08-验收报告.md",
+                                             "sha":  "B3CA3F03DCDC2466908301C120E9EDDF20CA47DDBE982A479D76C45EA4753395"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_43846c62e349",
+                       "run":  "run_87d95ce4622f",
+                       "dispatch":  "ctx_480a2541a1dd",
+                       "dept":  "04",
+                       "title":  "内置文字首轮验收",
+                       "note":  "报告区分离线通过和线上失败。仅确认报告交付。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/斐讯/tmp/99-Gemini-20261221-1728/08-04复核.md",
+                                             "sha":  "E1C8CA9ECA86EA9EB6D4D37D1EF8D1333CE238DB2A34F0D0FBF9E9C27D034C12"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_88d682252c38",
+                       "run":  "run_8cb6fe9232a3",
+                       "dispatch":  "ctx_ad9d67b3e99f",
+                       "dept":  "04",
+                       "title":  "工位改名一致性复核",
+                       "note":  "独立报告指出原花名册冲突。仅确认复核报告，原版本未放行。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/rename-sync-04-verify.md",
+                                             "sha":  "8ECA787802656E08F40863F5A5CF1DE43EB18526E3B2C7CFF8723E1AD98656B2"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_40bd4f086a8f",
+                       "run":  "run_8cb6fe9232a3",
+                       "dispatch":  "ctx_c3c24cf60163",
+                       "dept":  "04",
+                       "title":  "总规则联合复核",
+                       "note":  "报告列明本单及核查范围，首轮指出一处扫描命中。仅确认报告交付。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/joint-04-verify.md",
+                                             "sha":  "85D4DAD5611642DE4F9CF2552DBB8CE3D56C352A0902E5827BB7A191670ABC1F"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_93c6d2d9ffc1",
+                       "run":  "run_5ad1c63b8590",
+                       "dispatch":  "ctx_e41255d41275",
+                       "dept":  "04",
+                       "title":  "98 网页接入独立验收",
+                       "note":  "独立报告已交，记录模拟样例问题，未把一期整体判为通过。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/chatgpt-98-04-verify.md",
+                                             "sha":  "5232DF1D308AED3A2B8FF3B8D12E2FEB74472EC72F1E8A903DB9A75AC57C5F59"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_85dc2c9eae81",
+                       "run":  "run_5ad1c63b8590",
+                       "dispatch":  "ctx_51865362715d",
+                       "dept":  "01",
+                       "title":  "98 一期安装回执",
+                       "note":  "文件哈希与复核报告相符，一期独验仍有未达项，保留待核。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/chatgpt-98-01-build.md",
+                                             "sha":  "7A0AAB3553677650DC6AFAB77CE1652458AF99BEC95C6CAEFE4009EFCB92C843"
+                                         },
+                                         {
+                                             "path":  "J:/tmp/chatgpt-98-04-verify.md",
+                                             "sha":  "5232DF1D308AED3A2B8FF3B8D12E2FEB74472EC72F1E8A903DB9A75AC57C5F59"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_4d7750911626",
+                       "run":  "run_816521777a80",
+                       "dispatch":  "ctx_36b76dd4611e",
+                       "dept":  "04",
+                       "title":  "99 驱动独立复验",
+                       "note":  "工单 2b 出具 PASS 报告，未核实生成时的模式。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/gemini-99-04-verify.md",
+                                             "sha":  "13B71309EC7E47E41BE7ED06818FC7CC83522C8E7D7AA60A5B3132CF0E36730D"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_63ecebcb23de",
+                       "run":  "run_816521777a80",
+                       "dispatch":  "ctx_cef5b33aa5da",
+                       "dept":  "01",
+                       "title":  "99 驱动 1c 修复",
+                       "note":  "独立报告核对整合回执哈希和 1c 正文。只认定本次修复。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/gemini-99-01-fix.md",
+                                             "sha":  "74C1A2013F85700FD0C560421D3E361F4F907F51A51DEC3CEF8E98F2CC78478A"
+                                         },
+                                         {
+                                             "path":  "J:/tmp/gemini-99-04-verify.md",
+                                             "sha":  "13B71309EC7E47E41BE7ED06818FC7CC83522C8E7D7AA60A5B3132CF0E36730D"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_4bb1422c3fda",
+                       "run":  "run_816521777a80",
+                       "dispatch":  "ctx_d73047d4d448",
+                       "dept":  "01",
+                       "title":  "99 驱动初版",
+                       "note":  "整合回执记录首次提交未触发，后续修复不追溯认定。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/gemini-99-01-fix.md",
+                                             "sha":  "74C1A2013F85700FD0C560421D3E361F4F907F51A51DEC3CEF8E98F2CC78478A"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_6a36ce8a050a",
+                       "run":  "run_816521777a80",
+                       "dispatch":  "ctx_60ccec549609",
+                       "dept":  "01",
+                       "title":  "99 驱动中间版",
+                       "note":  "历史实测超时，整合回执与 1c 共用，原版本仍待核。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/gemini-99-01-fix.md",
+                                             "sha":  "74C1A2013F85700FD0C560421D3E361F4F907F51A51DEC3CEF8E98F2CC78478A"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_582171f0e313",
+                       "run":  "run_c773e17dc913",
+                       "dispatch":  "ctx_7179f53f5533",
+                       "dept":  "01",
+                       "title":  "治理双入口升级",
+                       "note":  "T1 回执与独立复核 B1 一致，确认限定范围的交付。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/rules-01-agents.md",
+                                             "sha":  "F51B1F185F5EE6DA65F268541A8A479CAC67336EF88D9FC234A27059C6D28A98"
+                                         },
+                                         {
+                                             "path":  "J:/tmp/joint-04-verify.md",
+                                             "sha":  "85D4DAD5611642DE4F9CF2552DBB8CE3D56C352A0902E5827BB7A191670ABC1F"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_a3534aa0cffe",
+                       "run":  "run_c773e17dc913",
+                       "dispatch":  "ctx_9989572e58c4",
+                       "dept":  "03",
+                       "title":  "工作流分级修订",
+                       "note":  "T2 回执与独立复核 B2 对应。后续更正另列。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/rules-03-workflow.md",
+                                             "sha":  "C070704E8AB5633DE366A1796F7D60F9E3D5B74A52E999DFC29E00892A63C3D8"
+                                         },
+                                         {
+                                             "path":  "J:/tmp/joint-04-verify.md",
+                                             "sha":  "85D4DAD5611642DE4F9CF2552DBB8CE3D56C352A0902E5827BB7A191670ABC1F"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_373b298a31b7",
+                       "run":  "run_c773e17dc913",
+                       "dispatch":  "ctx_5a77c8ea013e",
+                       "dept":  "03",
+                       "title":  "分级回执更正",
+                       "note":  "T2b 为更新同一份回执，保留指纹，不重复认定原交付。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/rules-03-workflow.md",
+                                             "sha":  "C070704E8AB5633DE366A1796F7D60F9E3D5B74A52E999DFC29E00892A63C3D8"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_031246af6157",
+                       "run":  "run_c773e17dc913",
+                       "dispatch":  "ctx_6f3b06680547",
+                       "dept":  "05",
+                       "title":  "占位表和索引",
+                       "note":  "T4 回执与独立复核 B5 对应，确认两项文档交付。",
+                       "approved":  true,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/rules-05-locktable.md",
+                                             "sha":  "030D8215286D1C975D39AE4A348D4C0F81DBA7A17CA183C57AD98F5886FE2872"
+                                         },
+                                         {
+                                             "path":  "J:/tmp/joint-04-verify.md",
+                                             "sha":  "85D4DAD5611642DE4F9CF2552DBB8CE3D56C352A0902E5827BB7A191670ABC1F"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_9788ec33fe8f",
+                       "run":  "run_c773e17dc913",
+                       "dispatch":  "ctx_c1df8bb8a6c2",
+                       "dept":  "04",
+                       "title":  "总规则原终验",
+                       "note":  "原执行失败，后续联合终验已有独立工单，不替原单记分。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/joint-04-verify.md",
+                                             "sha":  "85D4DAD5611642DE4F9CF2552DBB8CE3D56C352A0902E5827BB7A191670ABC1F"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_432824161adf",
+                       "run":  "run_2932a1f230f8",
+                       "dispatch":  "ctx_d5875c3b1bf9",
+                       "dept":  "02",
+                       "title":  "NAS 告警方案",
+                       "note":  "报告含工单号与派单号，但原执行失败，不能据此认定恢复或部署。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/nas-20261221-02-fixplan.md",
+                                             "sha":  "F6AE9F6AD4BD9D041A11F58FA0B49A229D751974407337005C73129006A01EF9"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_a949256012bf",
+                       "run":  "run_2932a1f230f8",
+                       "dispatch":  "ctx_9ea5e138de45",
+                       "dept":  "03",
+                       "title":  "NAS 告警取证",
+                       "note":  "报告含原工单号，执行失败。保留报告指纹待查。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/tmp/nas-20261221-03-evidence.md",
+                                             "sha":  "3274DA10AC05CB8647D98B15AC1E426CDCC13DFBB330FEF123F4555958CD2C99"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_5d35e3e18a62",
+                       "run":  "run_91090cfdc9e0",
+                       "dispatch":  "ctx_ecac4073f7a6",
+                       "dept":  "06",
+                       "title":  "06 工位核查",
+                       "note":  "后续核验明确缺投影。保留已结束记录，不追认交付。",
+                       "approved":  null,
+                       "documents":  [
+                                         {
+                                             "path":  "J:/配置备份/派单精简-20261221-2344/05-验收.md",
+                                             "sha":  "B5D955CD2639FDAD54F99E51F1ED3C9EF99A014B8BAFAE0BDC0CF4890A42FE95"
+                                         }
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_3dd1caa1440a",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_ece7e77248a9",
+                       "dept":  "01",
+                       "title":  "只读核查 · a1440a",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_f40a3200bd09",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_d9cb1a309d66",
+                       "dept":  "01",
+                       "title":  "只读核查 · 00bd09",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_d085516dcd4d",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_4dc1b94cb398",
+                       "dept":  "01",
+                       "title":  "只读核查 · 6dcd4d",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_b2f1e02186f1",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_5a96351cc7da",
+                       "dept":  "02",
+                       "title":  "只读核查 · 2186f1",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_a681b4fc2da9",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_08b233d271e6",
+                       "dept":  "03",
+                       "title":  "只读核查 · fc2da9",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_41f69b2a4a27",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_da3cd06f24c6",
+                       "dept":  "04",
+                       "title":  "只读核查 · 2a4a27",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   },
+                   {
+                       "id":  "task_8e93a9bf3358",
+                       "run":  "run_77dfcfcd5ef9",
+                       "dispatch":  "ctx_1e0092088b5f",
+                       "dept":  "05",
+                       "title":  "只读核查 · bf3358",
+                       "note":  "有结单回执，尚缺可独立核验的交付依据。",
+                       "approved":  null,
+                       "documents":  [
+
+                                     ],
+                       "cohort":  "original25"
+                   }
+               ],
+    "billing":  [
+
+                ],
+    "approvedTargets":  [
+
+                        ],
+    "baseline":  {
+                     "sample":  {
+                                    "asOf":  "2026-12-22T01:30:51+08:00",
+                                    "runs":  17,
+                                    "excluded":  1,
+                                    "other":  36,
+                                    "items":  [
+                                                  {
+                                                      "id":  "task_79c10db130d5",
+                                                      "run":  "run_658458fca6ce",
+                                                      "dispatch":  "ctx_590efab047d9",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  87.6,
+                                                      "model":  "magpie/group/gptgod",
+                                                      "created":  "2026-12-21T17:24:22.0000000+00:00",
+                                                      "ended":  "2026-12-21T17:25:49.5990000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "343700B2983272D447A3ADCCDFFB894DA69B757B59FC9ECB74EAAE8671FD5DD9"
+                                                  },
+                                                  {
+                                                      "id":  "task_0c9ae98b8b07",
+                                                      "run":  "run_bbfebf6862af",
+                                                      "dispatch":  "ctx_e500056a2951",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  104.8,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T16:47:56.0000000+00:00",
+                                                      "ended":  "2026-12-21T16:49:40.8090000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "B59902A38C66E5FBBC59F22963D7DA469D457E44593074152B61E80BA3FF0449"
+                                                  },
+                                                  {
+                                                      "id":  "task_4c665cf9fe57",
+                                                      "run":  "run_36c735256659",
+                                                      "dispatch":  "ctx_612e9188813a",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  140.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T16:19:59.0000000+00:00",
+                                                      "ended":  "2026-12-21T16:22:19.4920000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "58BA3B19A1A24D5CE26244A57A5087DDAE5DC1364086F6B9298F1D0585800318"
+                                                  },
+                                                  {
+                                                      "id":  "task_8f24c6166cc3",
+                                                      "run":  "run_36c735256659",
+                                                      "dispatch":  "ctx_8642e8b9bccc",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  43.8,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T16:24:09.0000000+00:00",
+                                                      "ended":  "2026-12-21T16:24:52.8110000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "8ADF35678D3085D412AAE038FEDEC491A8C7D06212F803528DAFA5FB3536647E"
+                                                  },
+                                                  {
+                                                      "id":  "task_fd4e3dc5693e",
+                                                      "run":  "run_a874f5fc0ec9",
+                                                      "dispatch":  "ctx_cb041dd1a530",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  165,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T15:57:52.0000000+00:00",
+                                                      "ended":  "2026-12-21T16:00:37.0150000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "A01FEA4F203A83B370D98543259ADE446F77B63A3B47140A05FE4497BF62C7A5"
+                                                  },
+                                                  {
+                                                      "id":  "task_77bb548b6a88",
+                                                      "run":  "run_a874f5fc0ec9",
+                                                      "dispatch":  "ctx_7b01632a2068",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  73,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T16:03:52.0000000+00:00",
+                                                      "ended":  "2026-12-21T16:05:04.9890000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "EA43048D0324ECA23386E1FBE42C5FD9B7DEF076AD9CC352CC1F2F7555B9B8EE"
+                                                  },
+                                                  {
+                                                      "id":  "task_957aa4f2eb89",
+                                                      "run":  "run_dc762372ca75",
+                                                      "dispatch":  "ctx_8bab1ea3a470",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  92.9,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T15:50:31.0000000+00:00",
+                                                      "ended":  "2026-12-21T15:52:03.9170000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "36161533ED07804F9B6C801FD75C4CE11CD1F6981BEA772BE3B5F8C062467B97"
+                                                  },
+                                                  {
+                                                      "id":  "task_8506961e0032",
+                                                      "run":  "run_b038a1f1240a",
+                                                      "dispatch":  "ctx_bd9692977028",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  257.4,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T15:10:44.0000000+00:00",
+                                                      "ended":  "2026-12-21T15:15:01.4160000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "3B696C58E5E4DD92C0F4AA3A6BF69EE7C26E031B30C228B494060AFC0CDA0317"
+                                                  },
+                                                  {
+                                                      "id":  "task_43846c62e349",
+                                                      "run":  "run_87d95ce4622f",
+                                                      "dispatch":  "ctx_480a2541a1dd",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  95.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T11:53:22.0000000+00:00",
+                                                      "ended":  "2026-12-21T11:54:57.1240000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "CEA610D8308E1F942979E8B94B393EE1A47088C5938F2BDE1F6DFEE7EDDA65B5"
+                                                  },
+                                                  {
+                                                      "id":  "task_6372a89664e8",
+                                                      "run":  "run_7055898650de",
+                                                      "dispatch":  "ctx_25a5cd6d5740",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  182.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T12:14:28.0000000+00:00",
+                                                      "ended":  "2026-12-21T12:17:30.1210000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "D159962AE78F36D2D5DAB6AA2F3AE9EAFD72C4D5699247F8134A35C5830201A5"
+                                                  },
+                                                  {
+                                                      "id":  "task_ea1b3f1c2c92",
+                                                      "run":  "run_eedef1ef90a5",
+                                                      "dispatch":  "ctx_a0eb55a7f924",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  579.7,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T08:03:52.0000000+00:00",
+                                                      "ended":  "2026-12-21T08:13:31.7330000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "17B89657826986BB6AA57D78871CD91CE26CEFFFF7D64689B0E6A53B02C00A4A"
+                                                  },
+                                                  {
+                                                      "id":  "task_dd50f43364bf",
+                                                      "run":  "run_eedef1ef90a5",
+                                                      "dispatch":  "ctx_0759b524b9f1",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  282.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T08:23:05.0000000+00:00",
+                                                      "ended":  "2026-12-21T08:27:47.6460000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "EC5AC31771BDAA231F676E36031440CCB4FC0D429AEC3DA8334476C6EB4ACD3F"
+                                                  },
+                                                  {
+                                                      "id":  "task_5d35e3e18a62",
+                                                      "run":  "run_91090cfdc9e0",
+                                                      "dispatch":  "ctx_ecac4073f7a6",
+                                                      "dept":  "06",
+                                                      "success":  true,
+                                                      "seconds":  154.9,
+                                                      "model":  "",
+                                                      "created":  "2026-12-21T00:55:57.0000000+00:00",
+                                                      "ended":  "2026-12-21T00:58:31.8950000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "2C935F7B4E81578131562F12149CF0731FF9A5413E84E69F5D31D6586325C0F5"
+                                                  },
+                                                  {
+                                                      "id":  "task_432824161adf",
+                                                      "run":  "run_2932a1f230f8",
+                                                      "dispatch":  "ctx_d5875c3b1bf9",
+                                                      "dept":  "02",
+                                                      "success":  false,
+                                                      "seconds":  63.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-20T16:36:06.0000000+00:00",
+                                                      "ended":  "2026-12-20T16:37:09.5920000+00:00",
+                                                      "done":  "missing",
+                                                      "digest":  ""
+                                                  },
+                                                  {
+                                                      "id":  "task_a949256012bf",
+                                                      "run":  "run_2932a1f230f8",
+                                                      "dispatch":  "ctx_9ea5e138de45",
+                                                      "dept":  "03",
+                                                      "success":  false,
+                                                      "seconds":  64.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-20T16:36:07.0000000+00:00",
+                                                      "ended":  "2026-12-20T16:37:11.1430000+00:00",
+                                                      "done":  "missing",
+                                                      "digest":  ""
+                                                  },
+                                                  {
+                                                      "id":  "task_88d682252c38",
+                                                      "run":  "run_8cb6fe9232a3",
+                                                      "dispatch":  "ctx_ad9d67b3e99f",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  517.9,
+                                                      "model":  "",
+                                                      "created":  "2026-12-20T06:34:07.0000000+00:00",
+                                                      "ended":  "2026-12-20T06:42:44.8520000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "E6B418FE10511F930494D7D3F0551463525492B494C8DD54FD13E8051B4EB8C2"
+                                                  },
+                                                  {
+                                                      "id":  "task_40bd4f086a8f",
+                                                      "run":  "run_8cb6fe9232a3",
+                                                      "dispatch":  "ctx_c3c24cf60163",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  442.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-20T08:04:55.0000000+00:00",
+                                                      "ended":  "2026-12-20T08:12:17.5990000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "32C8082B348D0E0BAD3E39A527309AD2B8AE58E33FBF61028E53EE128B04E946"
+                                                  },
+                                                  {
+                                                      "id":  "task_582171f0e313",
+                                                      "run":  "run_c773e17dc913",
+                                                      "dispatch":  "ctx_7179f53f5533",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  2121.7,
+                                                      "model":  "",
+                                                      "created":  "2026-12-17T06:10:12.0000000+00:00",
+                                                      "ended":  "2026-12-17T06:45:33.6780000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "39E165A1A45EDB5818052E1663851E999B18779B17C0A3C77A4E10C71901E1F6"
+                                                  },
+                                                  {
+                                                      "id":  "task_a3534aa0cffe",
+                                                      "run":  "run_c773e17dc913",
+                                                      "dispatch":  "ctx_9989572e58c4",
+                                                      "dept":  "03",
+                                                      "success":  true,
+                                                      "seconds":  1791.8,
+                                                      "model":  "",
+                                                      "created":  "2026-12-17T06:10:12.0000000+00:00",
+                                                      "ended":  "2026-12-17T06:40:03.8280000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "321C92ED0020CA4E173255B77BD614540010EBA70FF703B6BC3958E7F42D269C"
+                                                  },
+                                                  {
+                                                      "id":  "task_031246af6157",
+                                                      "run":  "run_c773e17dc913",
+                                                      "dispatch":  "ctx_6f3b06680547",
+                                                      "dept":  "05",
+                                                      "success":  true,
+                                                      "seconds":  519.2,
+                                                      "model":  "",
+                                                      "created":  "2026-12-17T06:10:14.0000000+00:00",
+                                                      "ended":  "2026-12-17T06:18:53.2110000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "5A8C1B4A023D943030343C9B44657F290920667B2D4E71EC376886D0F3B99699"
+                                                  },
+                                                  {
+                                                      "id":  "task_9788ec33fe8f",
+                                                      "run":  "run_c773e17dc913",
+                                                      "dispatch":  "ctx_c1df8bb8a6c2",
+                                                      "dept":  "04",
+                                                      "success":  false,
+                                                      "seconds":  15301.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-17T06:10:14.0000000+00:00",
+                                                      "ended":  "2026-12-17T10:25:15.6270000+00:00",
+                                                      "done":  "missing",
+                                                      "digest":  ""
+                                                  },
+                                                  {
+                                                      "id":  "task_373b298a31b7",
+                                                      "run":  "run_c773e17dc913",
+                                                      "dispatch":  "ctx_5a77c8ea013e",
+                                                      "dept":  "03",
+                                                      "success":  true,
+                                                      "seconds":  359.4,
+                                                      "model":  "",
+                                                      "created":  "2026-12-17T06:50:04.0000000+00:00",
+                                                      "ended":  "2026-12-17T06:56:03.3980000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "A60675F9009E551ED048A96657B5A41066E391E9754695E9B7525B73921173D5"
+                                                  },
+                                                  {
+                                                      "id":  "task_85dc2c9eae81",
+                                                      "run":  "run_5ad1c63b8590",
+                                                      "dispatch":  "ctx_51865362715d",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  845.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T19:09:00.0000000+00:00",
+                                                      "ended":  "2026-12-16T19:23:05.5030000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "12991A787144B1F72D79909A119FD87D9174C10295888762DF376B62BCFA3B06"
+                                                  },
+                                                  {
+                                                      "id":  "task_93c6d2d9ffc1",
+                                                      "run":  "run_5ad1c63b8590",
+                                                      "dispatch":  "ctx_e41255d41275",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  921.2,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T19:24:46.0000000+00:00",
+                                                      "ended":  "2026-12-16T19:40:07.1730000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "641327A13B88776BD4556B6E59FB5E5E9DF593DBB5FEBA1B28BF544CBCD11C26"
+                                                  },
+                                                  {
+                                                      "id":  "task_3dd1caa1440a",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_ece7e77248a9",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  1784.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T17:31:31.0000000+00:00",
+                                                      "ended":  "2026-12-16T18:01:15.4950000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "8DF254AA04BD9988F9557A83E6C6CD5FADE774490C31DD8017B1DF1A32BF7752"
+                                                  },
+                                                  {
+                                                      "id":  "task_b2f1e02186f1",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_5a96351cc7da",
+                                                      "dept":  "02",
+                                                      "success":  true,
+                                                      "seconds":  1653.3,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T17:31:31.0000000+00:00",
+                                                      "ended":  "2026-12-16T17:59:04.3100000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "BF29D5EC11072FA4B714996EE3ED678C6D67CE96B78B1C1C6CA514D91A82CBCD"
+                                                  },
+                                                  {
+                                                      "id":  "task_a681b4fc2da9",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_08b233d271e6",
+                                                      "dept":  "03",
+                                                      "success":  true,
+                                                      "seconds":  1681.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T17:31:32.0000000+00:00",
+                                                      "ended":  "2026-12-16T17:59:33.0850000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "E91D5BFF88E87C6DCB6CFF69FDC6506FA8086DA1B76714238D0D4019D4423662"
+                                                  },
+                                                  {
+                                                      "id":  "task_41f69b2a4a27",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_da3cd06f24c6",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  1561.4,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T17:31:33.0000000+00:00",
+                                                      "ended":  "2026-12-16T17:57:34.3660000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "16DBDB08D2A9EB09D504FBD5599860E51D8CD71408E61DFB1DC5A718F004C615"
+                                                  },
+                                                  {
+                                                      "id":  "task_8e93a9bf3358",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_1e0092088b5f",
+                                                      "dept":  "05",
+                                                      "success":  true,
+                                                      "seconds":  1692.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T17:31:33.0000000+00:00",
+                                                      "ended":  "2026-12-16T17:59:45.5310000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "93C1C7A05025484705AF7CF3BB7F31D76BEDCF82AEE9764F91266D37DCD9D40D"
+                                                  },
+                                                  {
+                                                      "id":  "task_f40a3200bd09",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_d9cb1a309d66",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  100.8,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T18:05:00.0000000+00:00",
+                                                      "ended":  "2026-12-16T18:06:40.8350000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "D95646C557A6149E7D0AECD8CAC2C1FA191C666017F36998EF49ACEAD007D208"
+                                                  },
+                                                  {
+                                                      "id":  "task_d085516dcd4d",
+                                                      "run":  "run_77dfcfcd5ef9",
+                                                      "dispatch":  "ctx_4dc1b94cb398",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  42.3,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T18:29:01.0000000+00:00",
+                                                      "ended":  "2026-12-16T18:29:43.2520000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "8F8D29F4A3BDA4D3B3DEE85CF1E1CA892587B3FD48A1E22D42404E833F374DB2"
+                                                  },
+                                                  {
+                                                      "id":  "task_5939e1cdcf6a",
+                                                      "run":  "run_10e1b747a51e",
+                                                      "dispatch":  "ctx_5b293f119914",
+                                                      "dept":  "05",
+                                                      "success":  true,
+                                                      "seconds":  382.7,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T15:54:29.0000000+00:00",
+                                                      "ended":  "2026-12-16T16:00:51.6690000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "9BC709AB62EBD8B8CF47C2D9E53B6CAFFD6578AD0960C413D83AC8F07BEAC1DF"
+                                                  },
+                                                  {
+                                                      "id":  "task_76e80ca41f77",
+                                                      "run":  "run_10e1b747a51e",
+                                                      "dispatch":  "ctx_b1b15bd14fd1",
+                                                      "dept":  "02",
+                                                      "success":  true,
+                                                      "seconds":  526.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T15:56:17.0000000+00:00",
+                                                      "ended":  "2026-12-16T16:05:03.5700000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "CA6610496E8D2125D7B3FCA0BF29565F73E3134F22C1F09EF551059EE945563C"
+                                                  },
+                                                  {
+                                                      "id":  "task_e774a33ac0eb",
+                                                      "run":  "run_10e1b747a51e",
+                                                      "dispatch":  "ctx_0e1d90b9fd22",
+                                                      "dept":  "03",
+                                                      "success":  true,
+                                                      "seconds":  465.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T15:56:18.0000000+00:00",
+                                                      "ended":  "2026-12-16T16:04:03.0770000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "B0569A4B9A8FF08D7ECB5C8F9EEAC43F343954534306BC652ED692F845BC344E"
+                                                  },
+                                                  {
+                                                      "id":  "task_0c7687464a2a",
+                                                      "run":  "run_10e1b747a51e",
+                                                      "dispatch":  "ctx_0cf75fa368ea",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  593.1,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T15:56:18.0000000+00:00",
+                                                      "ended":  "2026-12-16T16:06:11.1200000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "99B7EC697365787FBE5A2A67FA046EA38EA5F5087E5CB47C4B23E97AA5F82FCD"
+                                                  },
+                                                  {
+                                                      "id":  "task_d244f8b15885",
+                                                      "run":  "run_10e1b747a51e",
+                                                      "dispatch":  "ctx_abeb5d8c253d",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  446.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T15:56:19.0000000+00:00",
+                                                      "ended":  "2026-12-16T16:03:45.4980000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "5119588E9E7F392BEE341BD2FACF4703067DE1135429253B20C6F0836D3DC17C"
+                                                  },
+                                                  {
+                                                      "id":  "task_4bb1422c3fda",
+                                                      "run":  "run_816521777a80",
+                                                      "dispatch":  "ctx_d73047d4d448",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  423.9,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T12:25:25.0000000+00:00",
+                                                      "ended":  "2026-12-16T12:32:28.9390000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "14AF743DC2EB2B7BCB302A3D8C1046F98D487763E6790FA817DD84DC0D9F3DC5"
+                                                  },
+                                                  {
+                                                      "id":  "task_6a36ce8a050a",
+                                                      "run":  "run_816521777a80",
+                                                      "dispatch":  "ctx_60ccec549609",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  738.5,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T12:39:35.0000000+00:00",
+                                                      "ended":  "2026-12-16T12:51:53.4530000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "CAB407439EC0A39D0A4A00480007F3D444F97243760F976C7320ACA4A2C7D7E3"
+                                                  },
+                                                  {
+                                                      "id":  "task_63ecebcb23de",
+                                                      "run":  "run_816521777a80",
+                                                      "dispatch":  "ctx_cef5b33aa5da",
+                                                      "dept":  "01",
+                                                      "success":  true,
+                                                      "seconds":  725.6,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T14:12:26.0000000+00:00",
+                                                      "ended":  "2026-12-16T14:24:31.6100000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "534C10C6015496332D86D5EAB0DA74D7E37CB08CAD14CE962009FB97CBB28347"
+                                                  },
+                                                  {
+                                                      "id":  "task_4d7750911626",
+                                                      "run":  "run_816521777a80",
+                                                      "dispatch":  "ctx_36b76dd4611e",
+                                                      "dept":  "04",
+                                                      "success":  true,
+                                                      "seconds":  427.9,
+                                                      "model":  "",
+                                                      "created":  "2026-12-16T14:26:34.0000000+00:00",
+                                                      "ended":  "2026-12-16T14:33:41.8520000+00:00",
+                                                      "done":  "succeeded",
+                                                      "digest":  "3015A914D6DBB3CFA836EBDAEE1DF6011B7D512D89D6A08B29CDE1F328456AFA"
+                                                  }
+                                              ]
+                                },
+                     "usage":  {
+                                   "asOf":  "2026-12-22T01:31:40+08:00",
+                                   "duplicates":  0,
+                                   "rows":  [
+                                                {
+                                                    "model":  "gpt-6.3-astra",
+                                                    "requests":  492,
+                                                    "ok":  474,
+                                                    "input":  5850110,
+                                                    "output":  452585,
+                                                    "tokensKnown":  492,
+                                                    "costKnown":  474,
+                                                    "usd":  70.913205,
+                                                    "noId":  205
+                                                },
+                                                {
+                                                    "model":  "未标明模型",
+                                                    "requests":  73,
+                                                    "ok":  0,
+                                                    "input":  0,
+                                                    "output":  0,
+                                                    "tokensKnown":  73,
+                                                    "costKnown":  0,
+                                                    "usd":  0,
+                                                    "noId":  46
+                                                },
+                                                {
+                                                    "model":  "minimax-m4",
+                                                    "requests":  66,
+                                                    "ok":  66,
+                                                    "input":  240082,
+                                                    "output":  81926,
+                                                    "tokensKnown":  66,
+                                                    "costKnown":  66,
+                                                    "usd":  0.631933,
+                                                    "noId":  0
+                                                },
+                                                {
+                                                    "model":  "deepseek-v4.1-flash",
+                                                    "requests":  56,
+                                                    "ok":  56,
+                                                    "input":  108166,
+                                                    "output":  74177,
+                                                    "tokensKnown":  56,
+                                                    "costKnown":  56,
+                                                    "usd":  0.076751,
+                                                    "noId":  0
+                                                },
+                                                {
+                                                    "model":  "hy4-flash-free",
+                                                    "requests":  28,
+                                                    "ok":  28,
+                                                    "input":  218072,
+                                                    "output":  16247,
+                                                    "tokensKnown":  28,
+                                                    "costKnown":  28,
+                                                    "usd":  0.0,
+                                                    "noId":  0
+                                                }
+                                            ],
+                                   "audit":  {
+                                                 "raw":  715,
+                                                 "duplicates":  0,
+                                                 "conflicts":  0,
+                                                 "excludedUSD":  0,
+                                                 "unkeyed":  64,
+                                                 "unmatched":  651,
+                                                 "rejected":  0,
+                                                 "linked":  0,
+                                                 "invalidClaims":  0,
+                                                 "linkedUSD":  0,
+                                                 "unassignedUSD":  71.621889,
+                                                 "unassignedCount":  715
+                                             },
+                                   "allocated":  {
+
+                                                 }
+                               }
+                 }
+}
