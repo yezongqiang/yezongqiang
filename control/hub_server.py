@@ -10,6 +10,7 @@ import hmac
 import html
 import http.server
 import json
+import locale
 import os
 import re
 import secrets
@@ -140,10 +141,24 @@ def audit(entry: dict[str, Any]) -> None:
         fh.write(json.dumps(clean, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
+def decode_process_output(value: bytes | str | None) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value
+    try:
+        return value.decode("utf-8")
+    except UnicodeDecodeError:
+        # Windows tools may still emit the active code page. Keep the server
+        # alive and preserve readable output when a subprocess is not UTF-8.
+        encoding = locale.getpreferredencoding(False) or "mbcs"
+        return value.decode(encoding, errors="replace")
+
+
 def run_process(args: list[str], timeout: int = 60) -> dict[str, Any]:
     try:
-        proc = subprocess.run(args, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=timeout)
-        return {"exitCode": int(proc.returncode), "stdout": redact_string(proc.stdout or ""), "stderr": redact_string(proc.stderr or "")}
+        proc = subprocess.run(args, stdin=subprocess.DEVNULL, capture_output=True, text=False, timeout=timeout)
+        return {"exitCode": int(proc.returncode), "stdout": redact_string(decode_process_output(proc.stdout)), "stderr": redact_string(decode_process_output(proc.stderr))}
     except subprocess.TimeoutExpired as exc:
         return {"exitCode": 124, "stdout": redact_string(exc.stdout or "") if isinstance(exc.stdout, str) else "", "stderr": "timeout"}
     except OSError as exc:
